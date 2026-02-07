@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+langchain-openai
+python-dotenv
+pypdf
+pinecone
+sentence-transformers
+langchain-ollama
